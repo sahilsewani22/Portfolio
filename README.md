@@ -1,15 +1,6 @@
 # Sahil Sewani | Personal Portfolio
 
-\<sub>🌐 **LIVE PORTFOLIO:** [https://sahilsewani-portfolio.vercel.app/](https://sahilsewani-portfolio.vercel.app/)\</sub>
-
-\<p align="center">   \<a href="[https://sahilsewani-portfolio.vercel.app/](https://sahilsewani-portfolio.vercel.app/)">     \<strong>🚀 VISIT MY PORTFOLIO\</strong>   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Live-success?style=for-the-badge](https://img.shields.io/badge/Portfolio-Live-success?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Active-blue?style=for-the-badge](https://img.shields.io/badge/Status-Active-blue?style=for-the-badge)" />
-\</p>
+**LIVE PORTFOLIO:** [https://sahilsewani-portfolio.vercel.app/](https://sahilsewani-portfolio.vercel.app/)
 
 ## 👋 About Me
 
