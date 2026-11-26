@@ -78,11 +78,3 @@ Rishihood University, Sonipat, India
 - **Coding Profiles:** Codeforces and LeetCode – accessible through my portfolio.
 
 ---
-
-\<p align="center">
-&#x20; \*\*Building ideas. Learning continuously. Creating impact through technology.\*\*
-\</p>
-
-\<p align="center">
-&#x20; © 2026 Sahil Sewani. All Rights Reserved.
-\</p>
